@@ -18,7 +18,6 @@ window.PORTFOLIO_DATA = {
     location: "Subang Jaya, Malaysia · Alexandria, Egypt",
     moduleCode: "ENG60204",
     moduleName: "Professional Engineers and Society",
-    lecturer: "Ir. Ts. Dr. Nagentrau Muniandy",
     submissionDate: "29 November 2026",
     pledge: "I will uphold engineering integrity, verify every numerical model honestly against physics, and apply sustainable thermofluid design to serve society responsibly."
   },

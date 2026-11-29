@@ -176,7 +176,6 @@
       institution: "Taylor's University, Malaysia (Washington Accord Accredited)",
       moduleCode: "ENG60204",
       moduleName: "Professional Engineers and Society",
-      lecturer: "Ir. Ts. Dr. Nagentrau Muniandy",
       submissionDate: "29 November 2026"
     };
 
@@ -213,9 +212,9 @@
       "</span>" +
       "        </div>" +
       '        <div class="iso-cell">' +
-      '          <span class="iso-cell__label">Assessor / Lecturer</span>' +
+      '          <span class="iso-cell__label">Programme</span>' +
       '          <span class="iso-cell__val">' +
-      student.lecturer +
+      student.programme +
       "</span>" +
       "        </div>" +
       '        <div class="iso-cell">' +
