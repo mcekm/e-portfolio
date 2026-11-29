@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PO Attainment (PO01–PO12) · Karim Elgedawy · ENG60204 E-Portfolio</title>
+  <meta name="description" content="Criterion 3 — Quantitative and qualitative Programme Outcome attainment (PO01–PO12) with verified Taylor's University academic records, ANSYS validation posters, and BMW industrial evidence." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Scoped ISO 5457 Engineering Monograph micro-details & token fallbacks for PO Attainment */
+    @property --fade-start {
+      syntax: "<length>";
+      inherits: false;
+      initial-value: 0px;
+    }
+    @property --fade-end {
+      syntax: "<length>";
+      inherits: false;
+      initial-value: 0px;
+    }
+
+    .po-page {
+      --_paper: var(--paper, #f4f1ea);
+      --_surface: var(--surface, #ffffff);
+      --_ink: var(--ink, #15181c);
+      --_ink-muted: var(--ink-muted, #555c66);
+      --_rule: var(--rule, #d5cfc4);
+      --_vermilion: var(--vermilion, #c83e1d);
+      --_cobalt: var(--cobalt, #1b4d7a);
+      --_mono: var(--font-mono, "IBM Plex Mono", ui-monospace, Consolas, monospace);
+      --_sans: var(--font-sans, "IBM Plex Sans", system-ui, -apple-system, sans-serif);
+      background: var(--_paper);
+      color: var(--_ink);
+      font-family: var(--_sans);
+      padding-block: clamp(2.5rem, 5vw, 4.25rem) clamp(4rem, 7vw, 6rem);
+    }
+
+    .po-page .container {
+      inline-size: min(1240px, calc(100% - clamp(2rem, 5vw, 4rem)));
+      margin-inline: auto;
+    }
+
+    /* Page Header */
+    .po-page .page-head {
+      padding-block-end: 2rem;
+      margin-block-end: 2.75rem;
+      border-block-end: 1.5px solid var(--_ink);
+    }
+
+    .po-head-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem 1.5rem;
+      font-family: var(--_mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--_ink-muted);
+      margin-block-end: 0.9rem;
+    }
+
+    .po-head-kicker {
+      color: var(--_vermilion);
+      font-weight: 600;
+    }
+
+    .po-page .page-head h1 {
+      font-family: var(--_sans);
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.1;
+      margin: 0 0 1rem;
+      color: var(--_ink);
+    }
+
+    .po-page .page-head .page-lead {
+      max-inline-size: 70ch;
+      font-size: 1.05rem;
+      line-height: 1.72;
+      color: var(--_ink-muted);
+      margin: 0;
+    }
+
+    /* FIG. 01 Engineering Plot Plate */
+    .po-page .figure-plate {
+      background: var(--_surface);
+      border: 1px solid var(--_rule);
+      padding: clamp(1.25rem, 3vw, 2.25rem);
+      margin-block-end: 3.25rem;
+    }
+
+    .figure-plate-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem 2rem;
+      padding-block-end: 1.1rem;
+      margin-block-end: 1.25rem;
+      border-block-end: 1px solid var(--_rule);
+    }
+
+    .figure-plate-id {
+      font-family: var(--_mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--_vermilion);
+      font-weight: 600;
+      margin-block-end: 0.25rem;
+    }
+
+    .figure-plate-title {
+      font-size: clamp(1.1rem, 2vw, 1.35rem);
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      margin: 0;
+      color: var(--_ink);
+    }
+
+    .plot-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.35rem;
+      font-family: var(--_mono);
+      font-size: 0.72rem;
+      color: var(--_ink-muted);
+    }
+
+    .plot-legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .plot-swatch {
+      inline-size: 12px;
+      block-size: 12px;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    .plot-swatch--cobalt { background: var(--_cobalt); }
+    .plot-swatch--vermilion { background: var(--_vermilion); }
+    .plot-swatch--line {
+      inline-size: 18px;
+      block-size: 2px;
+      background: var(--_vermilion);
+      position: relative;
+    }
+    .plot-swatch--line::after {
+      content: "";
+      position: absolute;
+      inset-inline-start: 50%;
+      inset-block-start: 50%;
+      inline-size: 7px;
+      block-size: 7px;
+      border-radius: 50%;
+      background: var(--_surface);
+      border: 2px solid var(--_vermilion);
+      transform: translate(-50%, -50%);
+    }
+    .plot-swatch--dash {
+      inline-size: 18px;
+      block-size: 0;
+      border-block-start: 1.5px dashed var(--_ink-muted);
+    }
+
+    .plot-readout-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.65rem 1.5rem;
+      margin-block-start: 1rem;
+      padding: 0.75rem 1rem;
+      background: #f8f6f1;
+      border: 1px solid var(--_rule);
+      font-family: var(--_mono);
+      font-size: 0.78rem;
+      color: var(--_ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .plot-readout-strip .readout-label {
+      color: var(--_ink-muted);
+      text-transform: uppercase;
+      font-size: 0.7rem;
+      letter-spacing: 0.06em;
+      margin-inline-end: 0.4rem;
+    }
+
+    .plot-readout-strip .is-gap {
+      color: var(--_vermilion);
+      font-weight: 600;
+    }
+
+    .figure-caption {
+      margin: 1rem 0 0;
+      font-size: 0.86rem;
+      line-height: 1.6;
+      color: var(--_ink-muted);
+    }
+
+    .figure-caption strong {
+      font-family: var(--_mono);
+      font-size: 0.78rem;
+      color: var(--_ink);
+      letter-spacing: 0.04em;
+    }
+
+    /* 4-Cluster Summary Strip */
+    .cluster-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0;
+      margin-block-start: 1.5rem;
+      border-block-start: 1px solid var(--_rule);
+      border-inline-start: 1px solid var(--_rule);
+    }
+
+    @media (max-width: 860px) {
+      .cluster-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 500px) {
+      .cluster-strip { grid-template-columns: 1fr; }
+    }
+
+    .cluster-cell {
+      padding: 1rem 1.15rem;
+      border-inline-end: 1px solid var(--_rule);
+      border-block-end: 1px solid var(--_rule);
+      background: var(--_surface);
+    }
+
+    .cluster-cell-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      font-family: var(--_mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--_ink-muted);
+      margin-block-end: 0.45rem;
+    }
+
+    .cluster-cell-pos {
+      color: var(--_cobalt);
+      font-weight: 600;
+    }
+
+    .cluster-cell-metrics {
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+      font-family: var(--_mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cluster-cell-quant {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--_ink);
+    }
+
+    .cluster-cell-qual {
+      font-size: 0.84rem;
+      color: var(--_ink-muted);
+    }
+
+    /* Accessible PES 4-Cluster Tabs (modern-web-guidance: tabs) */
+    .po-tabs-section {
+      margin-block-start: 1rem;
+    }
+
+    .tabs-bar-wrap {
+      border-block-end: 1px solid var(--_rule);
+      margin-block-end: 2.75rem;
+    }
+
+    .po-page .tabs-bar {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: stretch;
+      gap: 0.25rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+      scroll-snap-type: inline proximity;
+      scroll-padding-inline: 2.5rem;
+      --fade-size: 2.5rem;
+      --fade-dir: right;
+      --fade-start-pos: 0;
+      --fade-end-pos: 100%;
+      mask:
+        linear-gradient(black, black) no-clip subtract,
+        linear-gradient(to var(--fade-dir), black, transparent) var(--fade-start-pos) 0 / var(--fade-start) 100% no-repeat no-clip,
+        linear-gradient(to var(--fade-dir), transparent, black) var(--fade-end-pos) 0 / var(--fade-end) 100% no-repeat no-clip;
+      animation: reveal-fade-start linear both, hide-fade-end linear both;
+      animation-timeline: scroll(self inline);
+      animation-range: 0 var(--fade-size), calc(100% - var(--fade-size)) 100%;
+      transition: --fade-start 0.2s, --fade-end 0.2s;
+    }
+
+    .po-page .tabs-bar::-webkit-scrollbar { display: none; }
+    .po-page .tabs-bar.more-start { --fade-start: var(--fade-size); }
+    .po-page .tabs-bar.more-end { --fade-end: var(--fade-size); }
+
+    @keyframes reveal-fade-start {
+      to { --fade-start: var(--fade-size); }
+    }
+    @keyframes hide-fade-end {
+      from { --fade-end: var(--fade-size); }
+    }
+
+    .po-page .tabs-bar [role="tab"] {
+      position: relative;
+      flex: none;
+      scroll-snap-align: start;
+      appearance: none;
+      background: transparent;
+      border: 0;
+      padding: 0.9rem 1.2rem;
+      font-family: var(--_mono);
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+      color: var(--_ink-muted);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.15s ease;
+    }
+
+    .po-page .tabs-bar [role="tab"]:hover {
+      color: var(--_ink);
+    }
+
+    .po-page .tabs-bar [role="tab"][aria-selected="true"] {
+      color: var(--_ink);
+    }
+
+    .po-page .tabs-bar [role="tab"][aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      border-block-end: 3px solid var(--_vermilion);
+    }
+
+    /* Tab Panels Grid Stack — zero padding/border/margin on [role="tabpanel"] itself! */
+    .tab-panels-stack {
+      display: grid;
+    }
+
+    .tab-panels-stack > [role="tabpanel"] {
+      grid-area: 1 / 1;
+      padding: 0;
+      margin: 0;
+      border: 0;
+      background: transparent;
+    }
+
+    .tab-panels-stack > [role="tabpanel"][hidden] {
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .tab-panels-stack > [role="tabpanel"]:not([hidden]) {
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Spacious Single-Column Monograph + Sticky Left Rail */
+    .po-page .po-monograph-layout {
+      display: grid;
+      grid-template-columns: 258px minmax(0, 1fr);
+      gap: clamp(2.25rem, 4.5vw, 4.25rem);
+      align-items: start;
+    }
+
+    @media (max-width: 960px) {
+      .po-page .po-monograph-layout {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+    }
+
+    .po-page .po-rail {
+      position: sticky;
+      inset-block-start: 5.5rem;
+      background: var(--_surface);
+      border: 1px solid var(--_rule);
+      padding: 1.15rem 1rem;
+    }
+
+    @media (max-width: 960px) {
+      .po-page .po-rail {
+        position: static;
+        padding: 1rem;
+      }
+    }
+
+    .po-rail-title {
+      font-family: var(--_mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--_ink-muted);
+      padding-block-end: 0.65rem;
+      margin: 0 0 0.5rem;
+      border-block-end: 1px solid var(--_rule);
+    }
+
+    .po-rail-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.15rem;
+    }
+
+    .po-rail-list li {
+      min-inline-size: 0;
+      overflow: hidden;
+    }
+
+    @media (max-width: 960px) {
+      .po-rail-list {
+        grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+        gap: 0.35rem;
+      }
+    }
+
+    .po-rail-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.45rem;
+      min-inline-size: 0;
+      max-inline-size: 100%;
+      overflow: hidden;
+      padding: 0.42rem 0.5rem;
+      text-decoration: none;
+      font-family: var(--_mono);
+      font-size: 0.75rem;
+      color: var(--_ink-muted);
+      border-inline-start: 2px solid transparent;
+      font-variant-numeric: tabular-nums;
+      transition: color 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+    }
+
+    .po-rail-link:hover {
+      color: var(--_ink);
+      background: #f8f6f1;
+    }
+
+    .po-rail-link.is-active {
+      color: var(--_ink);
+      background: #f5f2eb;
+      border-inline-start-color: var(--_cobalt);
+      font-weight: 600;
+    }
+
+    .po-rail-link.is-lowest {
+      color: var(--_vermilion);
+    }
+    .po-rail-link.is-lowest.is-active {
+      border-inline-start-color: var(--_vermilion);
+      background: rgba(200, 62, 29, 0.06);
+    }
+
+    .po-rail-code {
+      font-weight: 600;
+      color: inherit;
+    }
+
+    .po-rail-name {
+      flex: 1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-family: var(--_sans);
+      font-size: 0.76rem;
+      opacity: 0.88;
+    }
+
+    .po-rail-score {
+      flex-shrink: 0;
+      font-size: 0.72rem;
+    }
+
+    .po-rail-note {
+      margin-block-start: 0.85rem;
+      padding-block-start: 0.75rem;
+      border-block-start: 1px solid var(--_rule);
+      font-family: var(--_mono);
+      font-size: 0.68rem;
+      line-height: 1.5;
+      color: var(--_ink-muted);
+    }
+
+    .po-rail-note span {
+      color: var(--_vermilion);
+      font-weight: 600;
+    }
+
+    /* Spacious Single-Column PO Dossier Entries (4rem vertical gap!) */
+    .po-dossier-stream {
+      display: flex;
+      flex-direction: column;
+      gap: 4rem;
+    }
+
+    .po-page .po-entry {
+      padding-block-end: 4rem;
+      border-block-end: 1px solid var(--_rule);
+      scroll-margin-top: 6rem;
+    }
+
+    .po-page .po-entry:last-child {
+      padding-block-end: 0;
+      border-block-end: 0;
+    }
+
+    .po-entry-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem 2rem;
+      margin-block-end: 1.5rem;
+    }
+
+    .po-entry-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem 0.75rem;
+      font-family: var(--_mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      margin-block-end: 0.55rem;
+    }
+
+    .po-code-tag {
+      display: inline-block;
+      padding: 0.2rem 0.55rem;
+      background: var(--_ink);
+      color: var(--_surface);
+      font-weight: 600;
+    }
+
+    .po-entry.is-lowest .po-code-tag {
+      background: var(--_vermilion);
+    }
+
+    .po-cluster-tag {
+      color: var(--_cobalt);
+      font-weight: 600;
+      padding: 0.18rem 0.5rem;
+      border: 1px solid var(--_rule);
+      background: var(--_surface);
+    }
+
+    .po-priority-tag {
+      color: var(--_vermilion);
+      font-weight: 600;
+      padding: 0.18rem 0.55rem;
+      border: 1px solid rgba(200, 62, 29, 0.45);
+      background: rgba(200, 62, 29, 0.06);
+    }
+
+    .po-entry h2 {
+      font-family: var(--_sans);
+      font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin: 0;
+      color: var(--_ink);
+    }
+
+    .po-scores-block {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0;
+      border: 1px solid var(--_rule);
+      background: var(--_surface);
+      font-family: var(--_mono);
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .po-score-cell {
+      padding: 0.55rem 0.95rem;
+      border-inline-start: 1px solid var(--_rule);
+    }
+
+    .po-score-cell:first-child {
+      border-inline-start: 0;
+    }
+
+    .po-score-label {
+      display: block;
+      font-size: 0.66rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--_ink-muted);
+      margin-block-end: 0.15rem;
+    }
+
+    .po-score-value {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--_cobalt);
+    }
+
+    .po-entry.is-lowest .po-score-value {
+      color: var(--_vermilion);
+    }
+
+    /* Official Verbatim Definition Inset */
+    .po-definition-inset {
+      background: var(--_surface);
+      border: 1px solid var(--_rule);
+      border-inline-start: 3px solid var(--_cobalt);
+      padding: 1.15rem 1.4rem;
+      margin-block-end: 1.85rem;
+    }
+
+    .po-entry.is-lowest .po-definition-inset {
+      border-inline-start-color: var(--_vermilion);
+    }
+
+    .po-subsection-label {
+      display: block;
+      font-family: var(--_mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--_ink-muted);
+      margin-block-end: 0.55rem;
+    }
+
+    .po-definition-inset blockquote {
+      margin: 0;
+      font-size: 0.96rem;
+      line-height: 1.68;
+      color: var(--_ink);
+      font-style: italic;
+      max-inline-size: 72ch;
+    }
+
+    /* Ruled Horizontal Module / Grade Table */
+    .po-module-block {
+      margin-block-end: 1.9rem;
+    }
+
+    .po-module-table-wrap {
+      overflow-x: auto;
+      background: var(--_surface);
+      border: 1px solid var(--_rule);
+    }
+
+    .po-module-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      text-align: left;
+    }
+
+    .po-module-table th {
+      font-family: var(--_mono);
+      font-size: 0.69rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--_ink-muted);
+      background: #f8f6f1;
+      padding: 0.6rem 1rem;
+      border-block-end: 1px solid var(--_rule);
+    }
+
+    .po-module-table td {
+      padding: 0.65rem 1rem;
+      border-block-end: 1px solid #ebe6dc;
+      vertical-align: middle;
+    }
+
+    .po-module-table tbody tr:last-child td {
+      border-block-end: 0;
+    }
+
+    .po-module-code {
+      font-family: var(--_mono);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--_ink);
+      white-space: nowrap;
+      width: 132px;
+    }
+
+    .po-module-grade {
+      font-family: var(--_mono);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-align: right;
+      white-space: nowrap;
+      width: 120px;
+    }
+
+    .grade-chip {
+      display: inline-block;
+      padding: 0.16rem 0.5rem;
+      border: 1px solid var(--_rule);
+      background: #f8f6f1;
+      color: var(--_ink);
+    }
+
+    .grade-chip--high {
+      border-color: rgba(27, 77, 122, 0.35);
+      background: rgba(27, 77, 122, 0.08);
+      color: var(--_cobalt);
+    }
+
+    .grade-chip--low {
+      border-color: rgba(200, 62, 29, 0.45);
+      background: rgba(200, 62, 29, 0.08);
+      color: var(--_vermilion);
+    }
+
+    /* Airy Elaboration Paragraph */
+    .po-elaboration {
+      margin-block-end: 2rem;
+    }
+
+    .po-elaboration p {
+      margin: 0;
+      max-inline-size: 68ch;
+      font-size: 1.02rem;
+      line-height: 1.75;
+      color: var(--_ink);
+    }
+
+    /* Actual Visual Evidence Thumbnail Plates */
+    .po-evidence-section {
+      margin-block-end: 2rem;
+    }
+
+    .po-page .evidence-plates {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .evidence-plate-btn {
+      appearance: none;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      padding: 0;
+      background: var(--_surface);
+      border: 1px solid var(--_rule);
+      cursor: pointer;
+      color: var(--_ink);
+      transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+
+    .evidence-plate-btn:hover,
+    .evidence-plate-btn:focus-visible {
+      border-color: var(--_cobalt);
+      transform: translateY(-2px);
+    }
+
+    .evidence-thumb-frame {
+      inline-size: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #ece8df;
+      border-block-end: 1px solid var(--_rule);
+      position: relative;
+    }
+
+    .evidence-thumb-frame img {
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    .evidence-plate-btn:hover .evidence-thumb-frame img {
+      transform: scale(1.03);
+    }
+
+    .evidence-plate-body {
+      padding: 0.8rem 0.95rem 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      flex: 1;
+    }
+
+    .evidence-plate-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      font-family: var(--_mono);
+      font-size: 0.69rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .evidence-plate-code {
+      color: var(--_vermilion);
+      font-weight: 600;
+    }
+
+    .evidence-plate-type {
+      color: var(--_ink-muted);
+    }
+
+    .evidence-plate-title {
+      font-family: var(--_sans);
+      font-size: 0.86rem;
+      font-weight: 600;
+      line-height: 1.38;
+      color: var(--_ink);
+    }
+
+    .evidence-plate-cta {
+      margin-block-start: auto;
+      padding-block-start: 0.45rem;
+      font-family: var(--_mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--_cobalt);
+    }
+
+    /* Lesson Learned Block */
+    .po-lesson-block {
+      background: #f8f6f1;
+      border: 1px solid var(--_rule);
+      border-inline-start: 2.5px solid var(--_ink);
+      padding: 1.15rem 1.4rem;
+    }
+
+    .po-lesson-block p {
+      margin: 0;
+      max-inline-size: 68ch;
+      font-size: 0.96rem;
+      line-height: 1.7;
+      color: var(--_ink);
+    }
+
+    /* Bottom Page Progression */
+    .page-progression {
+      margin-block-start: 4.5rem;
+      padding-block-start: 2rem;
+      border-block-start: 1.5px solid var(--_ink);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .prog-link {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      text-decoration: none;
+      padding: 0.9rem 1.25rem;
+      background: var(--_surface);
+      border: 1px solid var(--_rule);
+      min-inline-size: min(100%, 280px);
+      transition: border-color 0.16s ease;
+    }
+
+    .prog-link:hover {
+      border-color: var(--_ink);
+    }
+
+    .prog-link--next {
+      text-align: right;
+      border-color: var(--_cobalt);
+    }
+
+    .prog-link-kicker {
+      font-family: var(--_mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--_ink-muted);
+    }
+
+    .prog-link--next .prog-link-kicker {
+      color: var(--_vermilion);
+    }
+
+    .prog-link-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--_ink);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .evidence-plate-btn,
+      .evidence-thumb-frame img,
+      .po-rail-link {
+        transition: none !important;
+      }
+      .evidence-plate-btn:hover { transform: none; }
+      .evidence-plate-btn:hover .evidence-thumb-frame img { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content" class="po-page">
+    <div id="poAttainmentRoot" class="container">
+      <!-- Page Header -->
+      <header class="page-head">
+        <div class="po-head-meta">
+          <span class="po-head-kicker">SECTION 03 · PROGRAMME OUTCOME ATTAINMENT (PO01–PO12)</span>
+          <span>SHEET 03 OF 05 · TAYLOR'S BENG (HONS) MECHANICAL · WASHINGTON ACCORD</span>
+        </div>
+        <h1>Programme Outcome Attainment</h1>
+        <p class="page-lead">
+          Evidence-backed evaluation of all twelve Taylor's University School of Engineering Programme Outcomes across 104 earned credits, pairing quantitative transcript performance with qualitative reflections, ANSYS validation outputs, and OEM industrial records.
+        </p>
+      </header>
+
+      <!-- FIG. 01 — Quantitative vs. Qualitative PO Attainment Plot -->
+      <section class="figure-plate" aria-labelledby="fig01-heading">
+        <div class="figure-plate-top">
+          <div>
+            <div class="figure-plate-id">FIG. 01 · OBE ATTAINMENT PROFILE</div>
+            <h2 id="fig01-heading" class="figure-plate-title">Quantitative vs. Qualitative PO Attainment (PO01–PO12)</h2>
+          </div>
+          <div class="plot-legend" aria-label="Chart legend">
+            <span class="plot-legend-item"><span class="plot-swatch plot-swatch--cobalt" aria-hidden="true"></span>Quant % (Standard PO)</span>
+            <span class="plot-legend-item"><span class="plot-swatch plot-swatch--vermilion" aria-hidden="true"></span>Quant % (3 Lowest: PO03, PO06, PO11)</span>
+            <span class="plot-legend-item"><span class="plot-swatch plot-swatch--line" aria-hidden="true"></span>Qualitative Attainment %</span>
+            <span class="plot-legend-item"><span class="plot-swatch plot-swatch--dash" aria-hidden="true"></span>60% OBE Threshold</span>
+          </div>
+        </div>
+
+        <div id="poBarChartMount"></div>
+
+        <div id="poChartReadout" class="plot-readout-strip" aria-live="polite">
+          <div>
+            <span class="readout-label">Inspect Point</span>
+            <span>Hover or focus any PO column to inspect quantitative vs. qualitative attainment metrics.</span>
+          </div>
+          <div>
+            <span class="readout-label">Priority Gaps</span>
+            <span class="is-gap">PO11 (59%) · PO03 (62%) · PO06 (68%)</span>
+          </div>
+        </div>
+
+        <p class="figure-caption">
+          <strong>FIG. 01:</strong> Comparison of quantitative academic module attainment (%) against qualitative evidence-backed self-rating (converted from 1–5 scale to %) across PO01–PO12. Bars shaded in Thermal Vermilion mark the three lowest-attained outcomes targeted in Section 04 countermeasures.
+        </p>
+
+        <!-- 4-Cluster Summary Strip -->
+        <div id="poClusterSummary" class="cluster-strip" aria-label="PES 4-Cluster Attainment Summary"></div>
+      </section>
+
+      <!-- Accessible PES 4-Cluster Tabs + Spacious Single-Column Monograph -->
+      <section class="po-tabs-section" aria-label="Programme Outcome Dossiers by PES Cluster">
+        <div class="tabs-bar-wrap">
+          <div class="tabs-bar" focusgroup="tablist nomemory" role="tablist" aria-label="Filter Programme Outcomes by PES Cluster">
+            <button type="button" role="tab" id="tab-all" data-cluster="all" aria-selected="true" focusgroupstart>All 12 POs</button>
+            <button type="button" role="tab" id="tab-cognitive" data-cluster="Cognitive" aria-selected="false">Cognitive · PO1,2,4</button>
+            <button type="button" role="tab" id="tab-technical" data-cluster="Technical" aria-selected="false">Technical · PO3,5</button>
+            <button type="button" role="tab" id="tab-soft" data-cluster="Soft" aria-selected="false">Soft · PO9,10</button>
+            <button type="button" role="tab" id="tab-professional" data-cluster="Professional" aria-selected="false">Professional · PO6,7,8,11,12</button>
+          </div>
+        </div>
+
+        <div class="tab-panels-stack">
+          <div role="tabpanel" id="panel-all" data-cluster="all" aria-labelledby="tab-all">
+            <div class="tabpanel-inner"></div>
+          </div>
+          <div role="tabpanel" id="panel-cognitive" data-cluster="Cognitive" aria-labelledby="tab-cognitive" hidden="until-found">
+            <div class="tabpanel-inner"></div>
+          </div>
+          <div role="tabpanel" id="panel-technical" data-cluster="Technical" aria-labelledby="tab-technical" hidden="until-found">
+            <div class="tabpanel-inner"></div>
+          </div>
+          <div role="tabpanel" id="panel-soft" data-cluster="Soft" aria-labelledby="tab-soft" hidden="until-found">
+            <div class="tabpanel-inner"></div>
+          </div>
+          <div role="tabpanel" id="panel-professional" data-cluster="Professional" aria-labelledby="tab-professional" hidden="until-found">
+            <div class="tabpanel-inner"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Page Progression -->
+      <nav class="page-progression" aria-label="Section navigation">
+        <a class="prog-link" href="about.html">
+          <span class="prog-link-kicker">← Previous Section</span>
+          <span class="prog-link-title">02 · Executive Intro, Mission &amp; SWOT</span>
+        </a>
+        <a class="prog-link prog-link--next" href="po-evaluation.html">
+          <span class="prog-link-kicker">Next Section →</span>
+          <span class="prog-link-title">04 · PO Evaluation &amp; Countermeasures</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="data.js"></script>
+  <script src="shell.js"></script>
+  <script src="po-pages.js"></script>
+</body>
+</html>

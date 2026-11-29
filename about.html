@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02 Profile, SMART Mission &amp; SWOT — Karim Elgedawy (ENG60204)</title>
+  <meta name="description" content="Self-introduction, verified academic specifications, five-year SMART professional mission statement, and 2x2 personal SWOT engineering sheet for Karim Elgedawy.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="shell.js" defer></script>
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <!-- Editorial Page Header -->
+    <header class="page-header">
+      <div class="container page-header__grid">
+        <span class="kicker">Sheet 02 · Criterion 02 · Self-Introduction, Mission &amp; SWOT</span>
+        <h1>Engineering Profile &amp; Strategic Self-Analysis</h1>
+        <p class="section-lead">
+          Verified candidate specifications, a measurable five-year SMART professional mission aligned to Taylor's School of Engineering PEOs 1–4, and an honest internal-versus-external SWOT matrix.
+        </p>
+        <div class="page-header__meta" id="aboutHeaderMeta">
+          <span>CANDIDATE: <strong>Karim Samir Abdelkader Mohamed Elgedawy</strong></span>
+          <span>ID: <strong>0367306</strong></span>
+          <span>PROGRAMME: <strong>BEng (Hons) Mechanical Engineering</strong></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Section 02.1: Executive Summary & Technical Specification Table -->
+    <section class="sheet-band sheet-band--surface" aria-labelledby="profile-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Section 02.1 · Candidate Dossier</span>
+          <h2 id="profile-heading">Executive Summary &amp; Technical Specifications</h2>
+        </div>
+
+        <div class="about-lead-grid">
+          <div style="display: grid; gap: 1.5rem;">
+            <figure class="plate-frame" style="margin: 0;">
+              <div class="plate-frame__head">
+                <span class="plate-label">PLATE 02</span>
+                <span class="plate-label">ID: 0367306</span>
+              </div>
+              <div class="plate-frame__media plate-frame__media--portrait">
+                <img
+                  src="assets/portrait_cv.jpg"
+                  alt="Formal portrait of Karim Elgedawy, Mechanical Engineering Honours candidate at Taylor's University"
+                  width="640"
+                  height="853"
+                  fetchpriority="high"
+                >
+              </div>
+              <figcaption class="plate-frame__caption">
+                PLATE 02 · CANDIDATE PORTRAIT · SCHOOL OF ENGINEERING, TAYLOR'S UNIVERSITY, MALAYSIA.
+              </figcaption>
+            </figure>
+
+            <blockquote class="po-entry__definition" style="background-color: var(--paper);">
+              <span class="fig-label" style="display: block; margin-bottom: 0.45rem; color: var(--cobalt);">Engineering Integrity Pledge</span>
+              <span id="studentPledge"></span>
+            </blockquote>
+          </div>
+
+          <div>
+            <div class="about-bio">
+              <p class="about-bio__lead">
+                Final-year Mechanical Engineering (Honours) candidate focused on verified thermofluid simulation, conjugate heat transfer, and practical mechanical diagnostics.
+              </p>
+              <p>
+                Originally from Alexandria, Egypt, and studying at Taylor's University in Malaysia, I combine strong upper-division analytical coursework (<strong>A</strong> in Advanced Thermofluid Engineering and Web Programming; <strong>A−</strong> in Numerical Methods and Control) with real Kuwait OEM service experience at Ali M. T. Alghanim &amp; Sons and Al Ahlia Heavy Vehicles.
+              </p>
+            </div>
+
+            <table class="spec-table" aria-label="Candidate technical specifications">
+              <tbody id="specTableBody"></tbody>
+            </table>
+
+            <div class="btn-row" style="margin-top: 1.75rem;">
+              <button type="button" class="btn btn-secondary" id="btnInspectTranscript">Inspect Official Transcript (E4)</button>
+              <button type="button" class="btn btn-ghost" id="btnInspectEnrolment">Inspect Enrolment Letter (E6)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02.2: Monumental SMART Professional Mission Statement -->
+    <section class="sheet-band" aria-labelledby="mission-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Section 02.2 · Five-Year Engineering Direction (2027–2032)</span>
+          <h2 id="mission-heading">SMART Professional Mission Statement</h2>
+        </div>
+
+        <article class="mission-monolith" aria-label="Professional mission statement">
+          <span class="fig-label">STATEMENT OF INTENT · VERIFIED AGAINST S-M-A-R-T &amp; PEO 1–4 CRITERIA</span>
+          <p class="mission-monolith__quote" id="missionStatement"></p>
+        </article>
+
+        <div class="mission-grid">
+          <div>
+            <table class="smart-table" aria-label="SMART mission verification breakdown">
+              <tbody id="smartTableBody"></tbody>
+            </table>
+          </div>
+
+          <aside class="peo-panel" aria-labelledby="peo-heading">
+            <span class="fig-label">TAYLOR'S SCHOOL OF ENGINEERING</span>
+            <h3 id="peo-heading" style="margin-top: 0.35rem;">PEO 1–4 Alignment</h3>
+            <ul class="peo-list" id="peoList"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02.3: Breathable 2x2 Personal SWOT Engineering Sheet -->
+    <section class="sheet-band sheet-band--surface" aria-labelledby="swot-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Section 02.3 · Strategic Self-Assessment</span>
+          <h2 id="swot-heading">Personal SWOT Engineering Sheet</h2>
+          <p class="section-lead">
+            An evidence-grounded audit separating internal academic and industrial capabilities from external industry and licensing conditions—directly informing the PO gap-closure plans on Sheet 04.
+          </p>
+        </div>
+
+        <div class="swot-sheet" role="region" aria-label="Personal SWOT 2 by 2 Matrix">
+          <div class="swot-sheet__colhead" aria-hidden="true">
+            <div></div>
+            <div class="swot-axis-cell swot-axis-cell--helpful">+ Helpful to Objective</div>
+            <div class="swot-axis-cell swot-axis-cell--harmful">− Harmful to Objective</div>
+          </div>
+
+          <!-- Internal Row -->
+          <div class="swot-sheet__row">
+            <div class="swot-row-axis"><span>Internal Origin</span></div>
+
+            <section class="swot-quadrant swot-quadrant--helpful" aria-labelledby="swot-s-title">
+              <div class="swot-quadrant__head">
+                <h3 id="swot-s-title">Strengths</h3>
+                <span class="swot-quadrant__code">Internal · Helpful</span>
+              </div>
+              <ol class="swot-quadrant__list" id="swotStrengths"></ol>
+            </section>
+
+            <section class="swot-quadrant swot-quadrant--harmful" aria-labelledby="swot-w-title">
+              <div class="swot-quadrant__head">
+                <h3 id="swot-w-title">Weaknesses</h3>
+                <span class="swot-quadrant__code">Internal · Harmful</span>
+              </div>
+              <ol class="swot-quadrant__list" id="swotWeaknesses"></ol>
+            </section>
+          </div>
+
+          <!-- External Row -->
+          <div class="swot-sheet__row">
+            <div class="swot-row-axis"><span>External Origin</span></div>
+
+            <section class="swot-quadrant swot-quadrant--helpful" aria-labelledby="swot-o-title">
+              <div class="swot-quadrant__head">
+                <h3 id="swot-o-title">Opportunities</h3>
+                <span class="swot-quadrant__code">External · Helpful</span>
+              </div>
+              <ol class="swot-quadrant__list" id="swotOpportunities"></ol>
+            </section>
+
+            <section class="swot-quadrant swot-quadrant--harmful" aria-labelledby="swot-t-title">
+              <div class="swot-quadrant__head">
+                <h3 id="swot-t-title">Threats</h3>
+                <span class="swot-quadrant__code">External · Harmful</span>
+              </div>
+              <ol class="swot-quadrant__list" id="swotThreats"></ol>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02.4: Academic Referees & Sheet Continuation -->
+    <section class="sheet-band" aria-labelledby="ref-heading">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="kicker">Section 02.4 · Academic Verification</span>
+            <h2 id="ref-heading">Academic References</h2>
+          </div>
+          <a class="btn btn-primary" href="po-attainment.html">03 · Proceed to PO1–PO12 Attainment →</a>
+        </div>
+
+        <div class="ref-grid" id="referencesGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const data = window.PORTFOLIO_DATA;
+      if (!data) return;
+
+      const s = data.student;
+
+      // Pledge
+      const pledgeEl = document.getElementById("studentPledge");
+      if (pledgeEl) pledgeEl.textContent = "“" + s.pledge + "”";
+
+      // Header metadata
+      const metaEl = document.getElementById("aboutHeaderMeta");
+      if (metaEl) {
+        metaEl.innerHTML =
+          "<span>CANDIDATE: <strong>" + s.fullName + "</strong></span>" +
+          "<span>ID: <strong>" + s.studentId + "</strong></span>" +
+          "<span>CGPA: <strong>" + s.cgpa + " / 4.00 (" + s.creditsEarned + " CR)</strong></span>" +
+          "<span>EXPECTED GRADUATION: <strong>" + s.expectedGraduation + "</strong></span>";
+      }
+
+      // Technical Specification Table
+      const specBody = document.getElementById("specTableBody");
+      if (specBody) {
+        const rows = [
+          ["Full Legal Name", s.fullName],
+          ["Student Identification", s.studentId + " · Intake " + s.intake + " → " + s.expectedGraduation],
+          ["Programme & Accreditation", s.programme + " — " + s.institution],
+          ["Academic Standing", "CGPA " + s.cgpa + " / 4.00 (" + s.creditsEarned + " Credits Earned) · Recent SGPA: " + s.sgpaTrend.slice(-3).join(" → ")],
+          ["Core CAE & Code Stack", "ANSYS Fluent (CHT), ANSYS Mechanical (FEA), SolidWorks 3D CAD, MATLAB, Python, Linux CLI, HTML/CSS/JS"],
+          ["Industrial Experience", "Ali M. T. Alghanim & Sons Automotive Co. (BMW/Rolls-Royce/MINI) & Al Ahlia Heavy Vehicles, Kuwait"],
+          ["Medium of Instruction", "100% English-Medium Honours Programme (Verified by Taylor's MOI Certificate)"],
+          ["Location & Contact", s.location + " · " + s.email + " · " + s.phone]
+        ];
+        specBody.innerHTML = rows
+          .map(function (r) {
+            return "<tr><th scope=\"row\">" + r[0] + "</th><td>" + r[1] + "</td></tr>";
+          })
+          .join("");
+      }
+
+      // Evidence triggers
+      const btnTranscript = document.getElementById("btnInspectTranscript");
+      if (btnTranscript) {
+        btnTranscript.addEventListener("click", function () {
+          if (window.openEvidenceModal) window.openEvidenceModal("transcript_summary");
+        });
+      }
+      const btnEnrolment = document.getElementById("btnInspectEnrolment");
+      if (btnEnrolment) {
+        btnEnrolment.addEventListener("click", function () {
+          if (window.openEvidenceModal) window.openEvidenceModal("enrolment_cert");
+        });
+      }
+
+      // SMART Mission Statement
+      const missionEl = document.getElementById("missionStatement");
+      if (missionEl) missionEl.textContent = data.mission.statement;
+
+      const smartBody = document.getElementById("smartTableBody");
+      if (smartBody) {
+        smartBody.innerHTML = data.mission.smart
+          .map(function (item) {
+            return (
+              "<tr>" +
+              '<th scope="row"><span class="smart-table__key">' + item.key + "</span>" + item.label + "</th>" +
+              "<td>" + item.text + "</td>" +
+              "</tr>"
+            );
+          })
+          .join("");
+      }
+
+      const peoList = document.getElementById("peoList");
+      if (peoList) {
+        peoList.innerHTML = data.mission.peoAlignment
+          .map(function (p) {
+            return "<li>" + p + "</li>";
+          })
+          .join("");
+      }
+
+      // 2x2 SWOT Matrix
+      function renderSwotList(elId, prefix, items) {
+        const el = document.getElementById(elId);
+        if (!el || !Array.isArray(items)) return;
+        el.innerHTML = items
+          .map(function (text, idx) {
+            return (
+              '<li><span class="swot-quadrant__idx">' +
+              prefix +
+              "0" +
+              (idx + 1) +
+              "</span><span>" +
+              text +
+              "</span></li>"
+            );
+          })
+          .join("");
+      }
+
+      renderSwotList("swotStrengths", "S", data.swot.strengths);
+      renderSwotList("swotWeaknesses", "W", data.swot.weaknesses);
+      renderSwotList("swotOpportunities", "O", data.swot.opportunities);
+      renderSwotList("swotThreats", "T", data.swot.threats);
+
+      // Academic References
+      const refGrid = document.getElementById("referencesGrid");
+      if (refGrid && Array.isArray(data.references)) {
+        refGrid.innerHTML = data.references
+          .map(function (ref, idx) {
+            return (
+              '<article class="ref-card">' +
+              '  <span class="fig-label">REFEREE 0' + (idx + 1) + "</span>" +
+              '  <h3 style="margin-top: 0.2rem;">' + ref.name + "</h3>" +
+              '  <div class="ref-card__role">' + ref.role + "</div>" +
+              '  <div class="ref-card__org">' + ref.org + "</div>" +
+              '  <a class="ref-card__email" href="mailto:' + ref.email + '">' + ref.email + "</a>" +
+              "</article>"
+            );
+          })
+          .join("");
+      }
+    });
+  </script>
+</body>
+</html>

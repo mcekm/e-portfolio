@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karim Elgedawy — ENG60204 Mechanical Engineering E-Portfolio</title>
+  <meta name="description" content="ISO 5457 Technical Monograph E-Portfolio for Karim Samir Abdelkader Mohamed Elgedawy (ID: 0367306), Bachelor of Mechanical Engineering with Honours, Taylor's University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="shell.js" defer></script>
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <!-- Sheet 01: Editorial Hero -->
+    <section class="hero-sheet" aria-labelledby="hero-title">
+      <div class="container hero-sheet__grid">
+        <div class="hero-sheet__copy">
+          <span class="kicker">Sheet 01 · ENG60204 Professional Engineers &amp; Society</span>
+          <h1 id="hero-title">Karim Elgedawy — Mechanical Engineering &amp; Thermofluid Simulation</h1>
+          <p class="hero-sheet__subtitle">
+            Final-year BEng (Honours) Mechanical Engineering candidate at Taylor's University focused on conjugate heat transfer, ANSYS CFD/FEA verification, and practical OEM workshop discipline in Kuwait. This monograph presents my profile, verified PO1–PO12 attainment, self-evaluation, and creative engineering resume.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="about.html">02 · Read Engineering Profile →</a>
+            <a class="btn btn-secondary" href="creative-resume.html">05 · Creative Resume</a>
+          </div>
+          <div class="hero-sheet__meta" aria-label="Candidate key figures">
+            <div class="hero-stat">
+              <span class="hero-stat__label">Student ID</span>
+              <span class="hero-stat__value">0367306</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat__label">Standing &amp; Credits</span>
+              <span class="hero-stat__value">CGPA 3.15 · 104/136</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat__label">Expected Graduation</span>
+              <span class="hero-stat__value">September 2027</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="plate-frame" style="margin: 0;">
+          <div class="plate-frame__head">
+            <span class="plate-label">PLATE 01</span>
+            <span class="plate-label">REF: AAS/2556/25 · KUWAIT</span>
+          </div>
+          <div class="plate-frame__media">
+            <img
+              src="assets/portrait_workshop.jpg"
+              alt="Karim Elgedawy on the BMW, Rolls-Royce, and MINI engineering service floor at Ali M. T. Alghanim & Sons Automotive Co. in Kuwait"
+              width="800"
+              height="1000"
+              fetchpriority="high"
+            >
+          </div>
+          <figcaption class="plate-frame__caption">
+            PLATE 01 · ENGINEERING SERVICE FLOOR · ALI M. T. ALGHANIM &amp; SONS, KUWAIT — Certified BMW / Rolls-Royce / MINI technical service traineeship (31 Aug – 25 Sep 2025).
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Final Year Project (FYP): Interactive Passive PV Cooling Showcase -->
+    <section class="sheet-band sheet-band--surface" aria-labelledby="cfd-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Final Year Project (FYP) · Thermofluid &amp; CFD Analysis</span>
+          <h2 id="cfd-heading">Cooling Solar Panels Without Fans or Extra Power</h2>
+          <p class="section-lead">
+            My Final Year Project applies SolidWorks modeling and ANSYS Fluent CFD analysis to lower solar PV panel temperature naturally using a stepped aluminum heatsink and multi-inlet solar chimney.
+          </p>
+        </div>
+
+        <div class="cfd-canvas-wrap">
+          <div class="cfd-canvas-wrap__bar">
+            <span class="fig-label">FIG. 00 · FYP INTERACTIVE FLOW CONCEPT</span>
+            <div class="cfd-mode-switch" role="group" aria-label="FYP cooling comparison mode">
+              <button type="button" class="cfd-mode-btn is-active" data-cfd-mode="fyp" aria-pressed="true">FYP Design: Heatsink + Chimney</button>
+              <button type="button" class="cfd-mode-btn" data-cfd-mode="baseline" aria-pressed="false">Baseline: Uncooled PV Panel</button>
+            </div>
+          </div>
+          <div class="cfd-stage">
+            <canvas
+              id="cfdCanvas"
+              role="img"
+              aria-label="Interactive comparison showing hot stagnant air under an uncooled solar PV panel versus cool buoyancy-driven airflow through Karim's Final Year Project stepped aluminum heatsink and multi-inlet solar chimney."
+            ></canvas>
+          </div>
+          <div class="cfd-canvas-wrap__foot">
+            <span id="cfdModeReadout">MODE: FYP DESIGN — Cool air enters main &amp; secondary inlets, flows across stepped aluminum fins, and carries heat away by natural buoyancy.</span>
+            <span class="cfd-canvas-wrap__tag">CONCEPT ILLUSTRATION · ZERO PARASITIC POWER</span>
+          </div>
+        </div>
+
+        <div class="fyp-pillars" aria-label="Final Year Project overview">
+          <article class="fyp-pillar">
+            <h3 class="fyp-pillar__label">01 · The Problem</h3>
+            <p class="fyp-pillar__text">
+              Hot Malaysian sunlight overheats photovoltaic panels, reducing electrical output and accelerating thermal wear.
+            </p>
+          </article>
+          <article class="fyp-pillar">
+            <h3 class="fyp-pillar__label">02 · Passive Design</h3>
+            <p class="fyp-pillar__text">
+              A stepped aluminum heatsink and multi-inlet chimney pull cool ambient air beneath the panel by natural buoyancy—zero fans or electricity.
+            </p>
+          </article>
+          <article class="fyp-pillar">
+            <h3 class="fyp-pillar__label">03 · Engineering Analysis</h3>
+            <p class="fyp-pillar__text">
+              3D conjugate heat transfer (CHT) simulations in SolidWorks &amp; ANSYS Fluent verify cooling behavior while enforcing &lt;0.5% mass and &lt;2% energy balance.
+            </p>
+          </article>
+        </div>
+
+        <div class="fyp-actions">
+          <a class="btn btn-secondary" href="po-attainment.html#po-04">See FYP &amp; CFD Evidence in PO Attainment →</a>
+          <button type="button" class="btn btn-ghost" onclick="window.openEvidenceModal('fyp_schematic')">Inspect FYP Methodology Schematic (E7)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Row Architectural Dossier Index -->
+    <section class="sheet-band" aria-labelledby="index-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Portfolio Architecture · Sheets 02–05</span>
+          <h2 id="index-heading">Technical Dossier Index</h2>
+          <p class="section-lead">
+            Each assessment criterion of ENG60204 is structured as a dedicated, uncrowded sheet with primary evidence linked directly from official university and employer records.
+          </p>
+        </div>
+
+        <nav class="dossier-index" aria-label="Portfolio sheets index">
+          <a class="dossier-row" href="about.html">
+            <span class="dossier-row__num">02</span>
+            <div>
+              <span class="dossier-row__title">Profile, SMART Mission &amp; Personal SWOT</span>
+              <span class="dossier-row__rubric">Criterion 02 · Self-Introduction &amp; Strategic Plan</span>
+            </div>
+            <p class="dossier-row__desc">
+              Verified candidate specifications, five-year SMART career objective mapped to Taylor's PEOs 1–4, breathable 2×2 SWOT engineering matrix, and academic referees.
+            </p>
+            <span class="dossier-row__arrow">Open Sheet →</span>
+          </a>
+
+          <a class="dossier-row" href="po-attainment.html">
+            <span class="dossier-row__num">03</span>
+            <div>
+              <span class="dossier-row__title">Programme Outcomes (PO1–PO12) Attainment</span>
+              <span class="dossier-row__rubric">Criterion 03 · Evidence-Backed Monograph</span>
+            </div>
+            <p class="dossier-row__desc">
+              Complete analysis of all twelve Washington Accord Programme Outcomes organized by Cognitive, Technical, Professional, and Soft clusters with seven inspectable visual appendices.
+            </p>
+            <span class="dossier-row__arrow">Open Sheet →</span>
+          </a>
+
+          <a class="dossier-row" href="po-evaluation.html">
+            <span class="dossier-row__num">04</span>
+            <div>
+              <span class="dossier-row__title">PO Self-Evaluation &amp; Priority Countermeasures</span>
+              <span class="dossier-row__rubric">Criterion 04 · Gap Diagnostic &amp; Action Plan</span>
+            </div>
+            <p class="dossier-row__desc">
+              Quantitative-versus-qualitative attainment ledger, 12-axis radar plot, and structured short-term and long-term corrective actions targeting PO11, PO3, and PO6.
+            </p>
+            <span class="dossier-row__arrow">Open Sheet →</span>
+          </a>
+
+          <a class="dossier-row" href="creative-resume.html">
+            <span class="dossier-row__num">05</span>
+            <div>
+              <span class="dossier-row__title">Creative Resume &amp; Verified Downloads</span>
+              <span class="dossier-row__rubric">Criterion 05 · Visual Engineering Dossier</span>
+            </div>
+            <p class="dossier-row__desc">
+              High-resolution one-page creative technical resume plate, rubric alignment checklist, and direct downloads for both the visual portfolio resume and formal ATS CV.
+            </p>
+            <span class="dossier-row__arrow">Open Sheet →</span>
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+</body>
+</html>
